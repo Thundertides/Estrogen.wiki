@@ -26,31 +26,26 @@ These include:
 
 
 # Texture
-There are both a greyscale texture for dyeing and special texture for pride. 
+There are both a greyscale texture for dyeing and special texture for pride. (sorry for blur, github doesnt like image resizing :<)
 <!-- +I have no sources on the authors of each texture so please add this+ -->
 
-| Type | Texture |
+| Type | Icon Texture |
 | ---- | ------- |
 | Base | <img alt="Base Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs_whole.png" width="32">|
-| Base | <img alt="Base Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs_whole.png" width="32">|
-| Base | <img alt="Base Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs_whole.png" width="32">|
-| Base | <img alt="Base Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs_whole.png" width="32">|
+| Agender | <img alt="Agender Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/agender.png" width="32">|
+| Aromantic | <img alt="Aromantic Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/aromantic.png" width="32">|
+| Asexual | <img alt="Asexual Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/asexual.png" width="32">|
+| Bisexual | <img alt="Bisexual Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/bisexual.png" width="32">|
+| Demisexual | <img alt="Demisexual Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/demisexual.png" width="32">|
+| Genderfluid | <img alt="Genderfluid Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/genderfluid.png" width="32">|
+| Genderqueer | <img alt="Genderqueer Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/genderqueer.png" width="32">|
+| Intersex | <img alt="Intersex Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/intersex.png" width="32">|
+| Lesbian | <img alt="Lesbian Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/lesbian.png" width="32">|
+| Nonbinary | <img alt="Nonbinary Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/non_binary.png" width="32">|
+| Pansexual | <img alt="Pansexual Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/pansexual.png" width="32">|
+| Polyamorous | <img alt="Polyamorous Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/polyamorous.png" width="32">|
+| Polysexual | <img alt="Polysexual Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/polysexual.png" width="32">|
+| Pride | <img alt="Pride Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/pride.png" width="32">|
+| Trans | <img alt="Trans Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/trans.png" width="32">|
+| Vincian | <img alt="Vincian Thigh High Image" src="https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/thigh_highs/vincian.png" width="32">|
 
-# Sounds
-The place, break, step, and hit sound effects were recorded and edited by [erora](https://erora.live). They are heavily-edited composites of sounds produced by pill bottles and cotton swab boxes.
-
-### Generic
-| Sound | Subtitles | Source | Description | Resource location | Translation key | Volume | Pitch | Attenuation distance |
-| ----- | --------- | ------ | ----------- | ----------------- | --------------- | ------ | ----- | -------------------- |
-| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/break/break1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/break/break2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/break/break3.ogg) | None | Blocks | Once the block has broken | `estrogen.pill_box_break` | None | 1.0  | 1.0 | 16 |
-| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/place/place1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/place/place2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/place/place3.ogg) | None | Blocks | When the block is placed | `estrogen.pill_box_place` | None | 1.0  | 1.0 | 16 |
-| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/step/step1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/step/step2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/step/step3.ogg) | None | Blocks | While the block is in the process of being broken | `estrogen.pill_box_step` | None | 1.0  | 1.0 | 16 |
-| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/step/step1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/step/step2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/step/step3.ogg) | None | [Entity-Dependent](https://minecraft.wiki/w/Sound#Entity-dependent_categories) | Falling on the block with fall damage | `estrogen.pill_box_step` | None | 0.5 | 1.0 | 16 |
-| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/step/step1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/step/step2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/step/step3.ogg) | None | [Entity-Dependent](https://minecraft.wiki/w/Sound#Entity-dependent_categories) | Walking on the block | `estrogen.pill_box_step` | None | 1.0  | 1.0 | 16 |
-
-# History
-| Version | Changes |
-| ------- | ------- |
-| 4.3.0 (unreleased) | New sound effects recorded by erora. |
-| 4.2.1   | Can now be rotated in all directions.<br/>Fixed incorrect texture order. |
-| 4.2.0   | Added to the mod. |
