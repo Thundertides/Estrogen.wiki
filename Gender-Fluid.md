@@ -1,6 +1,4 @@
-<img alt="Visualization of all of Gender Fluid's forms" src="https://github.com/user-attachments/assets/4f1de7ee-fe05-48c1-b0a5-2bb8def7004e" height="200" align="right">
-
-
+<img alt="Visualization of all of Gender Fluid's forms" src="https://github.com/user-attachments/assets/7b55f9f3-5975-4d76-b51c-60e5765b4885" height="200" align="right">
 
 
 Testosterone Mixture is currently only used for the creation of gender fluid but that will change in future updates. <br><br><br><br><br>
@@ -14,7 +12,8 @@ Testosterone Mixture is currently only used for the creation of gender fluid but
 ### Draining
 | Ingredients | Recipe |
 | ----------- | ------ |
-| Testosterone Mixture Bucket | ![Visualization of the Testosterone Mixture Bucket's draining recipe](https://github.com/user-attachments/assets/bffe5fd7-746d-4af1-a035-2c1e28ec1c55)
+| Gender Fluid Bucket | ![Visualization of the Gender Fluid Bucket's draining recipe](https://github.com/user-attachments/assets/fbadf158-b953-4720-8ce7-8677581cd780)
+
 
 
 ### Spouting
@@ -32,7 +31,7 @@ Testosterone Mixture is currently only used for the creation of gender fluid but
 | Orange Tulip + [[Liquid Estrogen]] + Testosterone Mixture + Allium + Azure Bluet + Red Tulip + Poppy + Dandelion + Blue Orchid | ![Visualization of the Gender Fluid Recipe](https://github.com/user-attachments/assets/1cf6a901-af1f-466f-8ff3-162b2f58aba5) |
 
 # Texture
-There is one texture related to Testosterone Mixture:
+There are three textures related to Gender Fluid:
 <br><br>
 [Testosterone Mixture Bucket](https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/testosterone_mixture_bucket.png)<br>
 Testosterone Mixture uses a recolored water texture
