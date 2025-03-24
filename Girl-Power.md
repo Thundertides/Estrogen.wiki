@@ -1,0 +1,1 @@
+Girl Power is a potion effect caused by [[Estrogen Pill]], [[Gender Fluid]], [[Liquid Estrogen]], and [[Estrogen Patch]].
