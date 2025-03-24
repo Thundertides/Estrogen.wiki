@@ -7,7 +7,7 @@
   - [[Estrogen Pill Box]]
   - [[Dormant Dream Block]]
   - [[Dream Block]]
-  - [[Maple Wool]]
+  - [[Rosy Maple Wool]]
 * Items
   - [[Estrogen Pill]]
   - [[Crystal Estrogen Pill]]
