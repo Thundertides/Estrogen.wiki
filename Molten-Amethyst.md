@@ -1,4 +1,4 @@
-<img alt="Visualization of horse urine in a 2x2 fluid tank, the horse urine bucket, and bottle of horse urine" src="https://github.com/user-attachments/assets/8f367426-35fd-4c6e-aabc-cff7bd22b7c3" height="200" align="right">
+<img alt="Visualization of all versions of molten amethyst" src="https://github.com/user-attachments/assets/8f367426-35fd-4c6e-aabc-cff7bd22b7c3" height="200" align="right">
 
 
 Molten Amethyst is exactly as it sounds. It is created by mixing amethyst shards in the mixer while heated. It can be used to create [Crystal Estrogen Pills](https://github.com/MayaqqDev/Estrogen/wiki/Crystal-Estrogen-Pill), the only way of obtaining level 2 [[Girl Power]].<br><br><br><br><br>
