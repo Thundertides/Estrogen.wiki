@@ -17,4 +17,6 @@ Then you want to sand those balls (yikes!) with sand paper to make a testosteron
 ![image](https://github.com/user-attachments/assets/1c692fcf-3b42-4177-82e0-5f6ace6c7b71)
 <br><br>These combined with coal creates [[Testosterone Mixture]], which is the last thing you need to make [[gender fluid]] and then a [[gender change potion]]!
 
-<br><br> congrats!!! you have the visual effect without the fun part of the mod!!!
+<br><br> congrats!!! you have the visual effect without the fun part of the mod!!! <br><br>
+
+Now go explore the cool parts of the mod instead of bothering me thanks <3
