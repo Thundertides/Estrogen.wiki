@@ -7,4 +7,4 @@ The [[dream blocks|Dream Block]] and [[dash|Dashing]] use sound effects from *[C
 The sound effects for the [[cookie jar|Cookie Jar]] and [[estrogen pill boxes|Estrogen Pill Box]] have been recorded and edited by [erora](https://erora.live).
 
 ### Wiki
-This wiki has been created and maintained by [encode42](https://encode42).
+This wiki has been created and maintained by [encode42](https://encode42), newer pages were created by [Thundertides](https://github.com/Thundertides).
