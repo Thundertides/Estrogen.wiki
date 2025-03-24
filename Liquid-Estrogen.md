@@ -1,4 +1,5 @@
-<img alt="Visualization of all of Liquid Estrogen's forms" src="https://github.com/user-attachments/assets/736e3969-b21e-4c19-b1f3-cc59128d8dd8" height="200" align="right">
+<img alt="Visualization of all of Liquid Estrogen's forms" src="https://github.com/user-attachments/assets/95fbef87-7a4c-4ae8-b9e7-778786782ddb" height="200" align="right">
+
 
 
 Liquid Estrogen is a main component of Create: Estrogen and is currently mandatory for progression.
