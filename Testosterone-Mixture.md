@@ -19,19 +19,19 @@ Testosterone Mixture is currently only used for the creation of gender fluid but
 ### Spouting
 | Ingredients | Recipe |
 | ----------- | ------ |
-| Testosterone Mixture + [Bucket](https://minecraft.wiki/w/Bucket) | ![Visualization of the liquid estrogen bucket recipe](https://github.com/user-attachments/assets/1781af97-0671-4628-825d-9a74e88e9c93) |
+| Testosterone Mixture + [Bucket](https://minecraft.wiki/w/Bucket) | ![Visualization of the Testosterone Mixture bucket recipe](https://github.com/user-attachments/assets/1781af97-0671-4628-825d-9a74e88e9c93) |
 
 
 
 # Crafts
 
-
-
-# Usage
-Liquid Estrogen on the ground provides very temporary [[Girl Power]].
+### Mixing
+| Ingredients | Recipe |
+| ----------- | ------ |
+| Orange Tulip + [[Liquid Estrogen]] + Testosterone Mixture + Allium + Azure Bluet + Red Tulip + Poppy + Dandelion + Blue Orchid | ![Visualization of the Gender Fluid Recipe](https://github.com/user-attachments/assets/1cf6a901-af1f-466f-8ff3-162b2f58aba5) |
 
 # Texture
-There are three textures related to Molten Slime:
+There is one texture related to Testosterone Mixture:
 <br><br>
-[Liquid Estrogen Bucket](https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/liquid_estrogen_bucket.png)<br>
-Liquid Estrogen ([Flow](https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_flow.png)) ([Still](https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/block/liquid_estrogen/liquid_estrogen_still.png)) 
+[Testosterone Mixture Bucket](https://github.com/MayaqqDev/Estrogen/blob/architectury-1.20.1/common/src/main/resources/assets/estrogen/textures/item/testosterone_mixture_bucket.png)<br>
+Testosterone Mixture uses a recolored water texture
