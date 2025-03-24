@@ -2,7 +2,7 @@
 
 
 
-Liquid Estrogen is a main component of Create: Estrogen and is currently mandatory for progression.
+Liquid Estrogen is a main component of Create: Estrogen and is currently mandatory for progression. It creates most of the items and it when placed on the ground it acts like water. <br><br><br><br><br>
 
 # Obtaining
 ### Centrifuging
